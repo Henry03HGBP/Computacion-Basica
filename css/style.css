@@ -8,6 +8,14 @@
         sans-serif;
 }
 
+.titulo {
+    text-align: center;
+    align-items: center;
+    margin-top: 20px;
+    color: rgb(234, 208, 59);
+    background-color: #9E2343;
+}
+
 /* Barra de Navegación de la página principal */
 
 nav {
@@ -138,7 +146,15 @@ nav {
 .btn {
     text-align: center;
     align-items: center;
-    margin: 200px;
+    margin: 100px;
+}
+
+.titulo{
+    text-align: center;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 60px;
+    color: white;
 }
 
 /* Estilos para la página como trabajamos */
@@ -179,5 +195,22 @@ p {
     flex-direction: column; 
     align-items: center;
     margin: 50px;
-  
-}
+  }
+
+  .descripcion {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+  }
+
+  .background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    height: 80%;
+    object-fit: cover;
+    z-index: -1;
+    margin-top: 155px;
+  }
