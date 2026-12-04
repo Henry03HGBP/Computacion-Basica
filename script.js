@@ -25,6 +25,6 @@ function Alfredo() {
     location.href = "https://wa.me/5217711310918"
 }
 
-function DBlas() {
+function Blas() {
     location.href = "https://wa.me/5217715003000"
 }

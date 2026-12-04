@@ -214,3 +214,11 @@ p {
     z-index: -1;
     margin-top: 155px;
   }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+  }
