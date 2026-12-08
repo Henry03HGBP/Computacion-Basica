@@ -135,7 +135,7 @@ nav {
 .WhatsApp {
     background: #25D366;
     color: white;
-    padding: 15px;
+    padding: 1px;
     margin-bottom: 5px;
     font-size: 18px;
     border-radius: 8px;
@@ -221,4 +221,15 @@ p {
     margin-top: 20px;
     background-color: white;
     color: black;
+  }
+
+  .Descargar {
+    background: rgb(0, 255, 247);
+    color: black;
+    padding: 1px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    border-radius: 2px;
+    text-decoration: none;
+    cursor: pointer;
   }
